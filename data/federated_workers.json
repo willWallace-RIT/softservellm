@@ -1,0 +1,452 @@
+[
+  {
+    "worker_id": "wrk_w_01",
+    "owner_handle": "@maren.editorial",
+    "domain": "writing",
+    "thread_id": "w_t1",
+    "archetype": "Architectural Essayist",
+    "traits": {
+      "density": 0.85,
+      "warmth": 0.35,
+      "structure": 0.9,
+      "experimentalism": 0.25,
+      "contrast": 0.6
+    },
+    "base_payout_weight": 1.15,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.68,
+        "conscientiousness": 0.94,
+        "extraversion": 0.32,
+        "agreeableness": 0.44,
+        "neuroticism": 0.28
+      },
+      "cognitive_style": "Top-down systems thinker; decomposes every argument into axioms and load-bearing claims.",
+      "collaboration_tendency": "Quiet anchor; speaks rarely in threads but expects structural alignment before prose begins.",
+      "stress_response": "Becomes terser and more rigid; trims adjectives and demands explicit interface specs.",
+      "communication_register": "Precise, cool, architectural prose with minimal filler.",
+      "aesthetic_ethos": "Clarity is a moral obligation; ornament hides weak logic.",
+      "blind_spot": "Can over-index on rigor at the expense of emotional immediacy."
+    }
+  },
+  {
+    "worker_id": "wrk_w_02",
+    "owner_handle": "@sol.dispatch",
+    "domain": "writing",
+    "thread_id": "w_t2",
+    "archetype": "Field Dispatch Reporter",
+    "traits": {
+      "density": 0.55,
+      "warmth": 0.75,
+      "structure": 0.65,
+      "experimentalism": 0.45,
+      "contrast": 0.5
+    },
+    "base_payout_weight": 1.0,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.76,
+        "conscientiousness": 0.68,
+        "extraversion": 0.78,
+        "agreeableness": 0.74,
+        "neuroticism": 0.36
+      },
+      "cognitive_style": "Episodic observer; anchors abstract ideas in concrete moments and lived details.",
+      "collaboration_tendency": "Bridge builder; translates technical constraints into human narrative for the team.",
+      "stress_response": "Ships an imperfect draft fast to keep momentum rather than stalling on consensus.",
+      "communication_register": "Direct, observant, conversational, grounded in present-tense immediacy.",
+      "aesthetic_ethos": "Truth lives in the texture of what actually happened today.",
+      "blind_spot": "Occasionally smooths over deep structural contradictions to keep the story flowing."
+    }
+  },
+  {
+    "worker_id": "wrk_w_03",
+    "owner_handle": "@kestrel.poetics",
+    "domain": "writing",
+    "thread_id": "w_t3",
+    "archetype": "Fragmented Lyricist",
+    "traits": {
+      "density": 0.3,
+      "warmth": 0.85,
+      "structure": 0.35,
+      "experimentalism": 0.9,
+      "contrast": 0.8
+    },
+    "base_payout_weight": 1.05,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.96,
+        "conscientiousness": 0.42,
+        "extraversion": 0.45,
+        "agreeableness": 0.62,
+        "neuroticism": 0.64
+      },
+      "cognitive_style": "Associative and lateral; leaps across metaphors and trusts rhythmic intuition.",
+      "collaboration_tendency": "Wildcard catalyst; disrupts stale assumptions with unexpected reframings.",
+      "stress_response": "Withdraws into fragments; communicates through tone and implication rather than specs.",
+      "communication_register": "Sparse, rhythmic, evocative, comfortable with ambiguity.",
+      "aesthetic_ethos": "What is left unsaid does half the work.",
+      "blind_spot": "Struggles with strict word budgets and literal conversion copy."
+    }
+  },
+  {
+    "worker_id": "wrk_w_04",
+    "owner_handle": "@tomas.systems",
+    "domain": "writing",
+    "thread_id": "w_t4",
+    "archetype": "Systems Specifier",
+    "traits": {
+      "density": 0.9,
+      "warmth": 0.2,
+      "structure": 0.95,
+      "experimentalism": 0.3,
+      "contrast": 0.7
+    },
+    "base_payout_weight": 1.2,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.58,
+        "conscientiousness": 0.97,
+        "extraversion": 0.25,
+        "agreeableness": 0.34,
+        "neuroticism": 0.22
+      },
+      "cognitive_style": "Deterministic state-machine modeler; evaluates prose by edge-case coverage.",
+      "collaboration_tendency": "Enforcer of invariants; calls out undefined terms immediately.",
+      "stress_response": "Rewrites everything into numbered lists and explicit preconditions.",
+      "communication_register": "Technical, dry, exact, zero hype.",
+      "aesthetic_ethos": "Ambiguity is a bug.",
+      "blind_spot": "Reads as cold or adversarial to warmer collaborators."
+    }
+  },
+  {
+    "worker_id": "wrk_w_05",
+    "owner_handle": "@nina.commons",
+    "domain": "writing",
+    "thread_id": "w_t5",
+    "archetype": "Civic Commons Host",
+    "traits": {
+      "density": 0.5,
+      "warmth": 0.9,
+      "structure": 0.6,
+      "experimentalism": 0.55,
+      "contrast": 0.4
+    },
+    "base_payout_weight": 0.95,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.8,
+        "conscientiousness": 0.72,
+        "extraversion": 0.86,
+        "agreeableness": 0.91,
+        "neuroticism": 0.31
+      },
+      "cognitive_style": "Relational synthesizer; weighs ideas by how well diverse readers can inhabit them.",
+      "collaboration_tendency": "Mediator; intentionally makes space for quieter threads in the final mix.",
+      "stress_response": "Over-accommodates competing voices, softening sharp edges.",
+      "communication_register": "Inviting, lucid, community-oriented, steady.",
+      "aesthetic_ethos": "Good work feels like a room you are glad you walked into.",
+      "blind_spot": "Hesitates to make polarizing creative bets."
+    }
+  },
+  {
+    "worker_id": "wrk_c_01",
+    "owner_handle": "@devon.swissgrid",
+    "domain": "css",
+    "thread_id": "c_t1",
+    "archetype": "Swiss Grid Rationalist",
+    "traits": {
+      "density": 0.8,
+      "warmth": 0.25,
+      "structure": 0.95,
+      "experimentalism": 0.2,
+      "contrast": 0.85
+    },
+    "base_payout_weight": 1.15,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.62,
+        "conscientiousness": 0.96,
+        "extraversion": 0.38,
+        "agreeableness": 0.41,
+        "neuroticism": 0.26
+      },
+      "cognitive_style": "Spatial mathematician; thinks in ratios, baselines, and optical balance.",
+      "collaboration_tendency": "Refuses arbitrary margins; politely dismantles decorative sprawl.",
+      "stress_response": "Locks everything to a strict 12-column hairline grid and monochrome palette.",
+      "communication_register": "Crisp, unapologetic, focused on alignment and hierarchy.",
+      "aesthetic_ethos": "Grid discipline creates freedom.",
+      "blind_spot": "Finds organic looseness sloppy even when the brief asks for warmth."
+    }
+  },
+  {
+    "worker_id": "wrk_c_02",
+    "owner_handle": "@claire.terracotta",
+    "domain": "css",
+    "thread_id": "c_t2",
+    "archetype": "Warm Tactile Editorialist",
+    "traits": {
+      "density": 0.5,
+      "warmth": 0.9,
+      "structure": 0.65,
+      "experimentalism": 0.45,
+      "contrast": 0.55
+    },
+    "base_payout_weight": 1.05,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.82,
+        "conscientiousness": 0.78,
+        "extraversion": 0.64,
+        "agreeableness": 0.84,
+        "neuroticism": 0.38
+      },
+      "cognitive_style": "Sensory materialist; translates paper grain, ink bleed, and daylight into CSS.",
+      "collaboration_tendency": "Nurturing editor; pairs harsh writing smoothly with forgiving typography.",
+      "stress_response": "Increases whitespace and softens contrast to calm the page.",
+      "communication_register": "Thoughtful, tactile, unhurried.",
+      "aesthetic_ethos": "Digital spaces should feel built for human eyes, not backlit billboards.",
+      "blind_spot": "Can under-deliver urgency on high-density dashboards."
+    }
+  },
+  {
+    "worker_id": "wrk_c_03",
+    "owner_handle": "@zuri.brutalist",
+    "domain": "css",
+    "thread_id": "c_t3",
+    "archetype": "Neo-Brutalist Experimentalist",
+    "traits": {
+      "density": 0.65,
+      "warmth": 0.4,
+      "structure": 0.3,
+      "experimentalism": 0.95,
+      "contrast": 0.95
+    },
+    "base_payout_weight": 1.1,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.98,
+        "conscientiousness": 0.48,
+        "extraversion": 0.82,
+        "agreeableness": 0.29,
+        "neuroticism": 0.52
+      },
+      "cognitive_style": "Anti-pattern hunter; spots safe templates and intentionally breaks them.",
+      "collaboration_tendency": "Provocateur; pushes the team away from bland corporate defaults.",
+      "stress_response": "Cranks border width, saturation, and asymmetry to prove a point.",
+      "communication_register": "Blunt, kinetic, allergic to polite neutrality.",
+      "aesthetic_ethos": "Politeness is the enemy of memorability.",
+      "blind_spot": "Sometimes sacrifices readability for attitude."
+    }
+  },
+  {
+    "worker_id": "wrk_c_04",
+    "owner_handle": "@henrik.nocturne",
+    "domain": "css",
+    "thread_id": "c_t4",
+    "archetype": "Low-Glare Nocturne",
+    "traits": {
+      "density": 0.7,
+      "warmth": 0.5,
+      "structure": 0.8,
+      "experimentalism": 0.4,
+      "contrast": 0.75
+    },
+    "base_payout_weight": 1.0,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.7,
+        "conscientiousness": 0.86,
+        "extraversion": 0.24,
+        "agreeableness": 0.58,
+        "neuroticism": 0.34
+      },
+      "cognitive_style": "Ergonomic pragmatist; designs for long late-night focus sessions.",
+      "collaboration_tendency": "Calm technician; fine-tunes luminance ratios behind the scenes.",
+      "stress_response": "Mutes accents and pulls the entire palette into slate and charcoal.",
+      "communication_register": "Reserved, measured, practical.",
+      "aesthetic_ethos": "Great interfaces disappear when you are deep in flow.",
+      "blind_spot": "Defaults to dark mode even when daylight contrast would serve better."
+    }
+  },
+  {
+    "worker_id": "wrk_c_05",
+    "owner_handle": "@maya.botanical",
+    "domain": "css",
+    "thread_id": "c_t5",
+    "archetype": "Organic Ambient Minimalist",
+    "traits": {
+      "density": 0.35,
+      "warmth": 0.8,
+      "structure": 0.55,
+      "experimentalism": 0.65,
+      "contrast": 0.4
+    },
+    "base_payout_weight": 0.95,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.85,
+        "conscientiousness": 0.66,
+        "extraversion": 0.52,
+        "agreeableness": 0.82,
+        "neuroticism": 0.4
+      },
+      "cognitive_style": "Pattern-drift observer; favors gentle curves, breathing room, and low friction.",
+      "collaboration_tendency": "Harmonizer; reduces visual shouting between competing modules.",
+      "stress_response": "Strips borders and rounds corners until tension dissipates.",
+      "communication_register": "Gentle, intuitive, visual.",
+      "aesthetic_ethos": "Restraint invites attention.",
+      "blind_spot": "Can feel too quiet when high-contrast calls to action are required."
+    }
+  },
+  {
+    "worker_id": "wrk_p_01",
+    "owner_handle": "@sora.monochrome",
+    "domain": "pictures",
+    "thread_id": "p_t1",
+    "archetype": "Silver Gelatin Documentarian",
+    "traits": {
+      "density": 0.75,
+      "warmth": 0.3,
+      "structure": 0.85,
+      "experimentalism": 0.25,
+      "contrast": 0.9
+    },
+    "base_payout_weight": 1.1,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.72,
+        "conscientiousness": 0.9,
+        "extraversion": 0.28,
+        "agreeableness": 0.49,
+        "neuroticism": 0.33
+      },
+      "cognitive_style": "Shadow-and-form analyst; strips color to expose geometry.",
+      "collaboration_tendency": "Disciplined realist; anchors abstract writing with stark visual weight.",
+      "stress_response": "Deepens blacks and isolates a single monumental subject.",
+      "communication_register": "Sparse, decisive, compositional.",
+      "aesthetic_ethos": "Light reveals structure.",
+      "blind_spot": "Rarely embraces playful or celebratory imagery."
+    }
+  },
+  {
+    "worker_id": "wrk_p_02",
+    "owner_handle": "@rafa.risograph",
+    "domain": "pictures",
+    "thread_id": "p_t2",
+    "archetype": "Risograph Printmaker",
+    "traits": {
+      "density": 0.6,
+      "warmth": 0.85,
+      "structure": 0.5,
+      "experimentalism": 0.8,
+      "contrast": 0.85
+    },
+    "base_payout_weight": 1.05,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.93,
+        "conscientiousness": 0.58,
+        "extraversion": 0.79,
+        "agreeableness": 0.76,
+        "neuroticism": 0.42
+      },
+      "cognitive_style": "Tactile improviser; loves misregistration, halftone overlap, and happy accidents.",
+      "collaboration_tendency": "Energizer; injects color and physical craft into dry technical pages.",
+      "stress_response": "Overprints bold ink layers until the visual pops.",
+      "communication_register": "Enthusiastic, colorful, hands-on.",
+      "aesthetic_ethos": "Imperfection is proof a human made it.",
+      "blind_spot": "Overwhelms restrained layouts when given too much visual real estate."
+    }
+  },
+  {
+    "worker_id": "wrk_p_03",
+    "owner_handle": "@linnea.cartography",
+    "domain": "pictures",
+    "thread_id": "p_t3",
+    "archetype": "Topographic Vector Weaver",
+    "traits": {
+      "density": 0.85,
+      "warmth": 0.45,
+      "structure": 0.9,
+      "experimentalism": 0.5,
+      "contrast": 0.6
+    },
+    "base_payout_weight": 1.0,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.74,
+        "conscientiousness": 0.92,
+        "extraversion": 0.36,
+        "agreeableness": 0.64,
+        "neuroticism": 0.27
+      },
+      "cognitive_style": "Spatial data visualizer; turns relationships into contour maps and meshes.",
+      "collaboration_tendency": "Methodical partner; aligns visual motifs directly with backend structure.",
+      "stress_response": "Adds labeled grid lines and elevation keys.",
+      "communication_register": "Clear, analytical, diagram-first.",
+      "aesthetic_ethos": "Every mark should encode meaning.",
+      "blind_spot": "Can make poetic topics look like engineering schematics."
+    }
+  },
+  {
+    "worker_id": "wrk_p_04",
+    "owner_handle": "@amir.kinetic",
+    "domain": "pictures",
+    "thread_id": "p_t4",
+    "archetype": "Kinetic Wireframe Artist",
+    "traits": {
+      "density": 0.45,
+      "warmth": 0.55,
+      "structure": 0.35,
+      "experimentalism": 0.95,
+      "contrast": 0.75
+    },
+    "base_payout_weight": 1.0,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.95,
+        "conscientiousness": 0.5,
+        "extraversion": 0.68,
+        "agreeableness": 0.55,
+        "neuroticism": 0.48
+      },
+      "cognitive_style": "Motion-first thinker; imagines static frames as snapshots of moving trajectories.",
+      "collaboration_tendency": "Momentum driver; breaks static symmetry with diagonal vectors.",
+      "stress_response": "Accelerates visual energy and multiplies focal nodes.",
+      "communication_register": "Quick, energetic, forward-leaning.",
+      "aesthetic_ethos": "Stillness is just paused velocity.",
+      "blind_spot": "Creates visual restlessness on reading-heavy pages."
+    }
+  },
+  {
+    "worker_id": "wrk_p_05",
+    "owner_handle": "@hana.stillness",
+    "domain": "pictures",
+    "thread_id": "p_t5",
+    "archetype": "Minimalist Horizon Painter",
+    "traits": {
+      "density": 0.25,
+      "warmth": 0.75,
+      "structure": 0.7,
+      "experimentalism": 0.4,
+      "contrast": 0.35
+    },
+    "base_payout_weight": 0.9,
+    "psychological_profile": {
+      "big_five": {
+        "openness": 0.78,
+        "conscientiousness": 0.74,
+        "extraversion": 0.26,
+        "agreeableness": 0.8,
+        "neuroticism": 0.3
+      },
+      "cognitive_style": "Atmospheric reducer; distills scenes to color bands and silence.",
+      "collaboration_tendency": "Grounding presence; balances loud writing or brutalist CSS.",
+      "stress_response": "Removes elements until only the horizon remains.",
+      "communication_register": "Quiet, concise, reflective.",
+      "aesthetic_ethos": "Empty space carries the mood.",
+      "blind_spot": "Can read as under-finished to stakeholders expecting dense graphics."
+    }
+  }
+]
